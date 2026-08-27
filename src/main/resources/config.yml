@@ -1,0 +1,58 @@
+# Damage configuration
+# multiplier: Damage multiplier (1.0 = 100%, 0.5 = 50%, 2.0 = 200%)
+# cancel: true - cancel damage completely, false - do not cancel
+
+sources:
+  # Warden damage - ENTITY_ATTACK produced by WARDEN
+  warden:
+    enabled: true
+    multiplier: 0.5
+    cancel: false
+
+  # End crystal damage - ENTITY_EXPLOSION produced by END_CRYSTAL
+  end_crystal:
+    enabled: true
+    multiplier: 0.6
+    cancel: false
+
+  # Mace damage - ENTITY_ATTACK produced by player with MACE in hand
+  mace:
+    enabled: true
+    multiplier: 0.7
+    cancel: false
+
+  # TNT minecart damage - ENTITY_EXPLOSION produced by TNT_MINECART
+  tnt_minecart:
+    enabled: true
+    multiplier: 0.4
+    cancel: false
+
+  # Regular TNT damage - BLOCK_EXPLOSION
+  tnt:
+    enabled: true
+    multiplier: 0.5
+    cancel: false
+
+  # Creeper damage - ENTITY_EXPLOSION produced by CREEPER
+  creeper:
+    enabled: true
+    multiplier: 0.6
+    cancel: false
+
+  # Respawn anchor explosion - BLOCK_EXPLOSION
+  respawn_anchor:
+    enabled: true
+    multiplier: 0.5
+    cancel: false
+
+  # Bed explosion in Nether/End - BLOCK_EXPLOSION
+  bed:
+    enabled: true
+    multiplier: 0.5
+    cancel: false
+
+  # Fall damage - FALL
+  fall:
+    enabled: false
+    multiplier: 1.0
+    cancel: false

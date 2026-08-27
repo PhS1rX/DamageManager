@@ -1,0 +1,16 @@
+name: DamageManager
+version: 1.0
+author: PhS1rX
+main: dev.phs1rx.combatmanager.Main
+api-version: 1.21
+
+commands:
+  dmg:
+    description: Управление настройками урона
+    usage: /dmg reload
+    permission: damagemanager.admin
+
+permissions:
+  damagemanager.admin:
+    description: Права на управление плагином
+    default: op
